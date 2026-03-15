@@ -1,0 +1,13 @@
+{
+  "name": "shopmate",
+  "version": "0.1.0",
+  "description": "A lightweight shopping cart API — used as a Git Flow practice project.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node tests/runner.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "license": "MIT"
+}
